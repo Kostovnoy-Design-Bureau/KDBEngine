@@ -1,0 +1,3 @@
+/home/porolev/HDD0/Develop/Repo/KDBEngine/build/CMakeFiles/KDBEngine.dir
+/home/porolev/HDD0/Develop/Repo/KDBEngine/build/CMakeFiles/edit_cache.dir
+/home/porolev/HDD0/Develop/Repo/KDBEngine/build/CMakeFiles/rebuild_cache.dir
