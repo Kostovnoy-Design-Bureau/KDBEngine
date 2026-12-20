@@ -15,6 +15,7 @@ find_package(glm CONFIG REQUIRED)
 
 add_executable(KDBEngine
     src/main.cpp
+    src/Core/Engine.cpp
 )
 
 target_include_directories(KDBEngine PRIVATE
