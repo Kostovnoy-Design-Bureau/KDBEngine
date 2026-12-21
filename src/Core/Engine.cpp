@@ -1,6 +1,7 @@
 #include "Engine/Core/Engine.hpp"
 
 #include <GLFW/glfw3.h>
+#include <glm/glm.hpp>
 
 Engine::Engine()
 {
