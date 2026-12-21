@@ -1,3 +1,4 @@
-# ninja log v7
-0	1055	1797774369498990946	CMakeFiles/KDBEngine.dir/src/main.cpp.o	f712b5098c2e823a
-1056	1158	1797774370556341738	KDBEngine	26dad0160399d848
+# ninja log v6
+8	426	1797817298675929573	CMakeFiles/KDBEngine.dir/src/Core/Engine.cpp.o	7925b38a3e3eaa4b
+6	2932	1797817298673929575	CMakeFiles/KDBEngine.dir/src/main.cpp.o	e4578b0d9d990e87
+2943	3327	1797817301612927372	KDBEngine	c2a0bddf4d88d8df

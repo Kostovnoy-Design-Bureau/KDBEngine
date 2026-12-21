@@ -17,7 +17,7 @@ int main()
     GLFWwindow* window = glfwCreateWindow(
         1280,
         720,
-        "MiniEngine",
+        "KDBEngine",
         nullptr,
         nullptr
     );
