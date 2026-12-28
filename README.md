@@ -1,3 +1,5 @@
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 # KDBEngine 개발 지침서
  
 > C++ 초보 개발자를 위한 3D 게임 엔진 개발 목표, 규칙, 개발 환경 및 라이브러리 사용 설명서
